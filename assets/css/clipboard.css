@@ -15,7 +15,7 @@ a {
 }
 
 .container {
-  max-width: 375px;
+  /* max-width: 375px; */
   margin: auto;
   background-color: #FFF;
   background-image: url('/assets/img/bg-image.png');
@@ -104,6 +104,10 @@ margin-bottom: 48px;
   text-align: center;
   margin-bottom: 16px;
   color: rgba(76, 84, 92, 1);
+}
+
+.mac-desktop{
+  display: none;
 }
 
 .snippest img{
@@ -282,4 +286,118 @@ margin-bottom: 48px;
 .social-links{
   display: flex;
   gap: 40px;
+}
+
+@media (width > 1023px) {
+
+.pad{
+  padding: 0px;
+}
+
+
+.hero img{
+  margin-bottom: 56px;
+  margin-top: 128px;
+}
+
+h1{
+font-weight: 600;
+font-size: 46px;
+line-height: 100%;
+letter-spacing: -0.75px;
+text-align: center;
+}
+
+h4{
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0.15px;
+text-align: center;
+width: 730px;
+}
+
+.button{
+  display: flex;
+  flex-direction: row;
+  width: 475px;
+  gap: 16px;
+}
+
+.download-ios{
+  padding: 13px 36px;
+
+}
+
+.download-mac{
+  padding: 13px 36px;
+  color: #ffffff;
+}
+
+.hero{
+  margin-bottom: 150px;
+}
+
+.snippest h2{
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: -0.59px;
+  text-align: center;
+  margin-bottom: 20px;
+
+}
+
+.snippest-head p{
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0.14px;
+  text-align: center;
+  width: 730px;
+}
+
+.snippest-head{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.mac-desktop{
+  display: block;
+}
+
+.mac-mobile{
+  display: none;
+}
+
+.snippest-content{
+  display: flex;
+  gap: 110px;
+  flex-direction: row;
+}
+
+.snippest-three{
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 68px;
+}
+
+.snippest-three h3{
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: -0.39px;
+  text-align: left;
+}
+
+.snippest-three p{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 0.12px;
+  text-align: left;
+}
 }
